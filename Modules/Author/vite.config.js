@@ -19,8 +19,3 @@ export default defineConfig({
         }),
     ],
 });
-
-//export const paths = [
-//    'Modules/Author/resources/assets/sass/app.scss',
-//    'Modules/Author/resources/assets/js/app.js',
-//];
